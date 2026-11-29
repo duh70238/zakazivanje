@@ -5381,6 +5381,16 @@
       "updatedAt": 1795532124766
     },
     {
+      "id": "6c341257-7d54-4bf5-9f6d-621393189289",
+      "firstName": "Marija",
+      "lastName": "banka od Kace",
+      "date": "2026-12-01",
+      "time": "21:00",
+      "timeEnd": "22:00",
+      "description": "",
+      "updatedAt": 1795972253740
+    },
+    {
       "id": "d92d8829-d5be-44f9-b48a-8038577adff5",
       "firstName": "Sestra",
       "lastName": "izliva noge",
@@ -6131,5 +6141,5 @@
       "updatedAt": 1794654917502
     }
   ],
-  "updatedAt": 1795886225155
+  "updatedAt": 1795972254769
 }
