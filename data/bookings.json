@@ -5391,6 +5391,16 @@
       "updatedAt": 1795972253740
     },
     {
+      "id": "aa88bd30-c46e-43a2-a7d2-7cf388886335",
+      "firstName": "Bojana Masina",
+      "lastName": "sve",
+      "date": "2026-12-02",
+      "time": "09:15",
+      "timeEnd": "11:00",
+      "description": "",
+      "updatedAt": 1796040417134
+    },
+    {
       "id": "d92d8829-d5be-44f9-b48a-8038577adff5",
       "firstName": "Sestra",
       "lastName": "izliva noge",
@@ -6161,5 +6171,5 @@
       "updatedAt": 1794654917502
     }
   ],
-  "updatedAt": 1796039006517
+  "updatedAt": 1796040418621
 }
