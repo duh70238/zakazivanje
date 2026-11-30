@@ -6076,9 +6076,9 @@
       "lastName": "rostilj",
       "date": "2026-12-28",
       "time": "16:30",
-      "timeEnd": "17:30",
+      "timeEnd": "17:00",
       "description": "",
-      "updatedAt": 1796053062185
+      "updatedAt": 1796053076371
     },
     {
       "id": "ee5509d4-924a-48ae-b52b-048cec649f3d",
@@ -6191,5 +6191,5 @@
       "updatedAt": 1794654917502
     }
   ],
-  "updatedAt": 1796053064407
+  "updatedAt": 1796053077468
 }
