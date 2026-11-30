@@ -5881,6 +5881,16 @@
       "updatedAt": 1795976946184
     },
     {
+      "id": "2149f173-46cf-4796-949a-15c3d0707e3a",
+      "firstName": "Dr Danka",
+      "lastName": "gl",
+      "date": "2026-12-22",
+      "time": "17:20",
+      "timeEnd": "18:00",
+      "description": "",
+      "updatedAt": 1796059170133
+    },
+    {
       "id": "17e59613-fdd1-4089-b5a8-edf6b57171a4",
       "firstName": "Vesna",
       "lastName": "Lanin",
@@ -6201,5 +6211,5 @@
       "updatedAt": 1794654917502
     }
   ],
-  "updatedAt": 1796056467931
+  "updatedAt": 1796059171916
 }
