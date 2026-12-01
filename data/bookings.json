@@ -5391,16 +5391,6 @@
       "updatedAt": 1796040417134
     },
     {
-      "id": "d92d8829-d5be-44f9-b48a-8038577adff5",
-      "firstName": "Sestra",
-      "lastName": "izliva noge",
-      "date": "2026-12-02",
-      "time": "11:00",
-      "timeEnd": "13:30",
-      "description": "",
-      "updatedAt": 1793718343990
-    },
-    {
       "id": "a4eb1ffe-a971-4aac-b6b5-aba64700b533",
       "firstName": "Anita",
       "lastName": "frenc",
@@ -6231,5 +6221,5 @@
       "updatedAt": 1794654917502
     }
   ],
-  "updatedAt": 1796118216959
+  "updatedAt": 1796118298743
 }
