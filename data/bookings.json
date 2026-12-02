@@ -6221,6 +6221,16 @@
       "updatedAt": 1795532333482
     },
     {
+      "id": "2768bab3-7188-4649-b45f-f7f1097a192d",
+      "firstName": "Olja",
+      "lastName": "Telekom",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "timeEnd": "14:00",
+      "description": "",
+      "updatedAt": 1796227744759
+    },
+    {
       "id": "80c47f68-5553-41a7-b695-829c065231d7",
       "firstName": "Ivana Bojanina",
       "lastName": "ruke",
@@ -6291,5 +6301,5 @@
       "updatedAt": 1794654917502
     }
   ],
-  "updatedAt": 1796209608897
+  "updatedAt": 1796227746442
 }
