@@ -5971,6 +5971,16 @@
       "updatedAt": 1795799759059
     },
     {
+      "id": "a0a7d38f-f7eb-4569-8e99-84fa58a730a5",
+      "firstName": "Cerka poreska",
+      "lastName": "frenc",
+      "date": "2026-12-23",
+      "time": "18:15",
+      "timeEnd": "19:45",
+      "description": "",
+      "updatedAt": 1796327878299
+    },
+    {
       "id": "79030006-9bcb-49ea-93f6-c7e5e5546796",
       "firstName": "Marija",
       "lastName": "N ruke",
@@ -6331,5 +6341,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1796327851429
+  "updatedAt": 1796327879345
 }
