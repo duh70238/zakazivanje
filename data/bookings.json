@@ -5592,13 +5592,13 @@
     },
     {
       "id": "bdf0a41a-ae98-44da-9f62-61278ebf24fa",
-      "firstName": "Mama",
-      "lastName": "poreska",
+      "firstName": "Jana",
+      "lastName": "Priboj",
       "date": "2026-12-10",
       "time": "19:00",
       "timeEnd": "20:00",
       "description": "",
-      "updatedAt": 1794504521366
+      "updatedAt": 1796298815263
     },
     {
       "id": "f3fc2e59-897a-44ae-93f1-5f5268177c62",
@@ -6331,5 +6331,5 @@
       "updatedAt": 1794654917502
     }
   ],
-  "updatedAt": 1796241494809
+  "updatedAt": 1796298815997
 }
