@@ -5711,6 +5711,16 @@
       "updatedAt": 1794941153503
     },
     {
+      "id": "6e1f0991-2a43-45f9-9ba1-d8000c738ed5",
+      "firstName": "Dikic",
+      "lastName": "nokti",
+      "date": "2026-12-12",
+      "time": "15:30",
+      "timeEnd": "16:30",
+      "description": "",
+      "updatedAt": 1796456497079
+    },
+    {
       "id": "b6103f80-59e2-43d4-aac7-14b8e2419713",
       "firstName": "Datsika",
       "lastName": "obrve",
@@ -6341,5 +6351,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1796327879345
+  "updatedAt": 1796456497984
 }
