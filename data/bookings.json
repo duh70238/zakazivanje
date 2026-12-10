@@ -6281,6 +6281,16 @@
       "updatedAt": 1795532333482
     },
     {
+      "id": "5d347b7f-93bb-4b2c-b17c-1e3b415dc6c6",
+      "firstName": "Plava cerka Milena",
+      "lastName": "gl",
+      "date": "2026-12-30",
+      "time": "14:00",
+      "timeEnd": "15:00",
+      "description": "",
+      "updatedAt": 1796910165950
+    },
+    {
       "id": "2768bab3-7188-4649-b45f-f7f1097a192d",
       "firstName": "Olja",
       "lastName": "Telekom",
@@ -6391,5 +6401,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1796908519398
+  "updatedAt": 1796910166742
 }
