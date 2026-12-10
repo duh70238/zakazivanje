@@ -5771,6 +5771,16 @@
       "updatedAt": 1795694595926
     },
     {
+      "id": "910e5c9f-ec57-4c29-912e-53518ce6c566",
+      "firstName": "Nikine drugarice dr frenc",
+      "lastName": "0605252676",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "timeEnd": "18:30",
+      "description": "",
+      "updatedAt": 1796896501430
+    },
+    {
       "id": "7a1b0f0a-bf9b-4a4d-be31-eff95ea7ed4a",
       "firstName": "Tamara",
       "lastName": "lakira",
@@ -5779,16 +5789,6 @@
       "timeEnd": "15:00",
       "description": "",
       "updatedAt": 1794577232989
-    },
-    {
-      "id": "910e5c9f-ec57-4c29-912e-53518ce6c566",
-      "firstName": "Nikine drugarice dr",
-      "lastName": "0605252676",
-      "date": "2026-12-17",
-      "time": "17:00",
-      "timeEnd": "18:00",
-      "description": "",
-      "updatedAt": 1796039005148
     },
     {
       "id": "065e2143-d495-4030-87cf-6e99b104c09c",
@@ -6381,5 +6381,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1796733388420
+  "updatedAt": 1796896502344
 }
