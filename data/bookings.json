@@ -6281,6 +6281,16 @@
       "updatedAt": 1795532333482
     },
     {
+      "id": "3388acd2-6b26-436c-8b0b-9d9f792638e1",
+      "firstName": "Maya",
+      "lastName": "ruke",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "timeEnd": "20:00",
+      "description": "",
+      "updatedAt": 1796932740734
+    },
+    {
       "id": "5d347b7f-93bb-4b2c-b17c-1e3b415dc6c6",
       "firstName": "Plava cerka Milena",
       "lastName": "gl",
@@ -6401,5 +6411,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1796910166742
+  "updatedAt": 1796932741671
 }
