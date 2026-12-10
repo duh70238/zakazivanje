@@ -6311,6 +6311,16 @@
       "updatedAt": 1795860700032
     },
     {
+      "id": "9f9f7acd-df2f-4d6d-8ee1-66e864243aa7",
+      "firstName": "Komsinica",
+      "lastName": "korekcija",
+      "date": "2027-01-11",
+      "time": "13:00",
+      "timeEnd": "14:00",
+      "description": "",
+      "updatedAt": 1796908517832
+    },
+    {
       "id": "5da75aef-a0c0-468b-8706-bb26e318e07e",
       "firstName": "Setra od male pl",
       "lastName": "0637052398",
@@ -6381,5 +6391,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1796896502344
+  "updatedAt": 1796908519398
 }
