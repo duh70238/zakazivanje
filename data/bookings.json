@@ -5981,6 +5981,16 @@
       "updatedAt": 1796209607245
     },
     {
+      "id": "f40522ad-0f55-4b9a-bd24-98680092d296",
+      "firstName": "Rostilj",
+      "lastName": "skida",
+      "date": "2026-12-23",
+      "time": "13:45",
+      "timeEnd": "14:00",
+      "description": "",
+      "updatedAt": 1796937490677
+    },
+    {
       "id": "ade0358b-df34-4191-9316-7053036b910d",
       "firstName": "Dr od Marije",
       "lastName": "ruke",
@@ -6421,5 +6431,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1796935626167
+  "updatedAt": 1796937491298
 }
