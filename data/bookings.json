@@ -6351,6 +6351,16 @@
       "updatedAt": 1797012631256
     },
     {
+      "id": "ce1e8c30-baa8-4daa-9c67-1fd2d0a6f8e6",
+      "firstName": "Snjaka Dats",
+      "lastName": "kor",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "timeEnd": "16:00",
+      "description": "",
+      "updatedAt": 1797076907796
+    },
+    {
       "id": "80c47f68-5553-41a7-b695-829c065231d7",
       "firstName": "Ivana Bojanina",
       "lastName": "ruke",
@@ -6451,5 +6461,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797021113986
+  "updatedAt": 1797076909158
 }
