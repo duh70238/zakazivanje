@@ -6091,16 +6091,6 @@
       "updatedAt": 1795881371472
     },
     {
-      "id": "0e151e89-dce4-4b8b-8b2a-248f68ad2087",
-      "firstName": "Teodora",
-      "lastName": "r n crveni",
-      "date": "2026-12-25",
-      "time": "18:00",
-      "timeEnd": "19:30",
-      "description": "",
-      "updatedAt": 1795809685627
-    },
-    {
       "id": "f68fa70a-36f4-4065-9a48-183595a9a6d7",
       "firstName": "Atistotelova",
       "lastName": "z",
@@ -6491,5 +6481,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797161183585
+  "updatedAt": 1797161199275
 }
