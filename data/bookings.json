@@ -6051,6 +6051,16 @@
       "updatedAt": 1796579934720
     },
     {
+      "id": "5a16fecf-8be4-4bb7-89f2-59b49fa14359",
+      "firstName": "Anita",
+      "lastName": "ruke noge frenc",
+      "date": "2026-12-24",
+      "time": "17:00",
+      "timeEnd": "19:00",
+      "description": "",
+      "updatedAt": 1797243511911
+    },
+    {
       "id": "921a36c2-22e3-4734-b481-e3903053143d",
       "firstName": "Lana",
       "lastName": "rukee",
@@ -6481,5 +6491,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797161199275
+  "updatedAt": 1797243513320
 }
