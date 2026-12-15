@@ -5851,16 +5851,6 @@
       "updatedAt": 1795860493690
     },
     {
-      "id": "7779f193-ce60-49d4-8bfe-8f7e30a3d264",
-      "firstName": "Ivana bojanina",
-      "lastName": "ruke",
-      "date": "2026-12-21",
-      "time": "13:00",
-      "timeEnd": "14:00",
-      "description": "",
-      "updatedAt": 1794936181618
-    },
-    {
       "id": "10244ec6-432c-4ced-8076-a72fee216f92",
       "firstName": "Tanja",
       "lastName": "gl",
@@ -6521,5 +6511,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797346413064
+  "updatedAt": 1797349964343
 }
