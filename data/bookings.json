@@ -6411,16 +6411,6 @@
       "updatedAt": 1797089959823
     },
     {
-      "id": "80c47f68-5553-41a7-b695-829c065231d7",
-      "firstName": "Ivana Bojanina",
-      "lastName": "ruke",
-      "date": "2027-01-04",
-      "time": "12:00",
-      "timeEnd": "13:00",
-      "description": "",
-      "updatedAt": 1794936229225
-    },
-    {
       "id": "0b140982-64fa-4fec-93e5-3e5b96a1bce8",
       "firstName": "Dikic",
       "lastName": "komsini",
@@ -6521,5 +6511,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797346300955
+  "updatedAt": 1797346351130
 }
