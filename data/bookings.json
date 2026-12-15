@@ -5851,6 +5851,16 @@
       "updatedAt": 1795860493690
     },
     {
+      "id": "ff7fe66b-7d59-4d11-8192-ae1ede3fd4c2",
+      "firstName": "Nadja Ivanina",
+      "lastName": "izvina",
+      "date": "2026-12-21",
+      "time": "12:00",
+      "timeEnd": "14:00",
+      "description": "",
+      "updatedAt": 1797352932070
+    },
+    {
       "id": "10244ec6-432c-4ced-8076-a72fee216f92",
       "firstName": "Tanja",
       "lastName": "gl",
@@ -6521,5 +6531,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797350093449
+  "updatedAt": 1797352933861
 }
