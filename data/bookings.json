@@ -5981,6 +5981,16 @@
       "updatedAt": 1795637669517
     },
     {
+      "id": "3ef86723-35e2-46e6-b289-1746bc082e9c",
+      "firstName": "Alexandra",
+      "lastName": "prof",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "timeEnd": "20:00",
+      "description": "",
+      "updatedAt": 1797537712064
+    },
+    {
       "id": "fab7793a-bf19-4593-a55c-bee5af36f5c9",
       "firstName": "Dunja",
       "lastName": "moja",
@@ -6581,5 +6591,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797534690725
+  "updatedAt": 1797537712926
 }
