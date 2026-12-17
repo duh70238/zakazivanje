@@ -5971,16 +5971,6 @@
       "updatedAt": 1794838710847
     },
     {
-      "id": "96eb69e3-525b-4351-88a9-b932f242cb05",
-      "firstName": "Marija moja",
-      "lastName": "prskanje",
-      "date": "2026-12-22",
-      "time": "16:45",
-      "timeEnd": "17:20",
-      "description": "",
-      "updatedAt": 1795976946184
-    },
-    {
       "id": "2149f173-46cf-4796-949a-15c3d0707e3a",
       "firstName": "Dr Danka",
       "lastName": "gl",
@@ -6601,5 +6591,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797528820402
+  "updatedAt": 1797534573821
 }
