@@ -5841,6 +5841,16 @@
       "updatedAt": 1795712307386
     },
     {
+      "id": "71c50ebb-44de-4406-830a-1021bf48b629",
+      "firstName": "Teodora",
+      "lastName": "ruke-noge frenc",
+      "date": "2026-12-18",
+      "time": "18:45",
+      "timeEnd": "20:45",
+      "description": "",
+      "updatedAt": 1797528819469
+    },
+    {
       "id": "a078c49b-58c7-4dbc-a892-45cf89005778",
       "firstName": "Teodora",
       "lastName": "brankova",
@@ -6591,5 +6601,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797528736565
+  "updatedAt": 1797528820402
 }
