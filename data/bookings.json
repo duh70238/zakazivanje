@@ -5851,16 +5851,6 @@
       "updatedAt": 1797528819469
     },
     {
-      "id": "a078c49b-58c7-4dbc-a892-45cf89005778",
-      "firstName": "Teodora",
-      "lastName": "brankova",
-      "date": "2026-12-19",
-      "time": "08:30",
-      "timeEnd": "10:30",
-      "description": "",
-      "updatedAt": 1797161182832
-    },
-    {
       "id": "317f7813-717c-4f3c-9a95-9720f8bc5921",
       "firstName": "Nevena",
       "lastName": "od Dikic 0607171794",
@@ -6591,5 +6581,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797534573821
+  "updatedAt": 1797534690725
 }
