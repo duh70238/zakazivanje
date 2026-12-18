@@ -6181,16 +6181,6 @@
       "updatedAt": 1794838744409
     },
     {
-      "id": "a3362ad7-f8af-4d9c-ad4f-caa5a6aacb37",
-      "firstName": "Lara Majina",
-      "lastName": "bojaa",
-      "date": "2026-12-26",
-      "time": "15:30",
-      "timeEnd": "16:30",
-      "description": "",
-      "updatedAt": 1795870068678
-    },
-    {
       "id": "1aa93694-dd07-4287-a5fc-d8f0a4ecca7e",
       "firstName": "Natasa Moja",
       "lastName": "Ruke",
@@ -6591,5 +6581,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797537712926
+  "updatedAt": 1797601660733
 }
