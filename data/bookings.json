@@ -6481,16 +6481,6 @@
       "updatedAt": 1797435218759
     },
     {
-      "id": "0b140982-64fa-4fec-93e5-3e5b96a1bce8",
-      "firstName": "Dikic",
-      "lastName": "komsini",
-      "date": "2027-01-04",
-      "time": "20:00",
-      "timeEnd": "21:00",
-      "description": "",
-      "updatedAt": 1795860700032
-    },
-    {
       "id": "9f9f7acd-df2f-4d6d-8ee1-66e864243aa7",
       "firstName": "Komsinica",
       "lastName": "korekcija",
@@ -6631,5 +6621,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797679493756
+  "updatedAt": 1797692130718
 }
