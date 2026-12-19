@@ -6511,6 +6511,16 @@
       "updatedAt": 1797358308636
     },
     {
+      "id": "e1b26039-4d00-488d-9cb0-116be776d51a",
+      "firstName": "Dikic",
+      "lastName": "komsinica",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "timeEnd": "20:00",
+      "description": "",
+      "updatedAt": 1797692169289
+    },
+    {
       "id": "5da75aef-a0c0-468b-8706-bb26e318e07e",
       "firstName": "Setra od male pl",
       "lastName": "0637052398",
@@ -6621,5 +6631,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797692130718
+  "updatedAt": 1797692170393
 }
