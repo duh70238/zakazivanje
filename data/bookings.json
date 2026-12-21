@@ -6541,6 +6541,16 @@
       "updatedAt": 1797358308636
     },
     {
+      "id": "aa005464-e165-48ae-a8b7-ea65c127dbd1",
+      "firstName": "Dejana",
+      "lastName": "ruke",
+      "date": "2027-01-11",
+      "time": "18:00",
+      "timeEnd": "19:00",
+      "description": "",
+      "updatedAt": 1797873376000
+    },
+    {
       "id": "e1b26039-4d00-488d-9cb0-116be776d51a",
       "firstName": "Dikic",
       "lastName": "komsinica",
@@ -6671,5 +6681,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797869541344
+  "updatedAt": 1797873377646
 }
