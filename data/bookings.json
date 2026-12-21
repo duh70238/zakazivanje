@@ -6481,6 +6481,16 @@
       "updatedAt": 1797435218759
     },
     {
+      "id": "87771112-b38d-400a-baa5-97cdd60a8fee",
+      "firstName": "Nadja Ivanina",
+      "lastName": "ruke",
+      "date": "2027-01-04",
+      "time": "14:00",
+      "timeEnd": "15:00",
+      "description": "",
+      "updatedAt": 1797858232381
+    },
+    {
       "id": "9f9f7acd-df2f-4d6d-8ee1-66e864243aa7",
       "firstName": "Komsinica",
       "lastName": "korekcija",
@@ -6631,5 +6641,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797692170393
+  "updatedAt": 1797858233983
 }
