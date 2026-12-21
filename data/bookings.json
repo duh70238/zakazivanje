@@ -6511,6 +6511,16 @@
       "updatedAt": 1797860696279
     },
     {
+      "id": "fbe93fe9-3403-439d-800d-b92b681ef06e",
+      "firstName": "Ivona",
+      "lastName": "losi nokti",
+      "date": "2027-01-04",
+      "time": "16:00",
+      "timeEnd": "18:00",
+      "description": "",
+      "updatedAt": 1797886572426
+    },
+    {
       "id": "9f9f7acd-df2f-4d6d-8ee1-66e864243aa7",
       "firstName": "Komsinica",
       "lastName": "korekcija",
@@ -6681,5 +6691,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797873377646
+  "updatedAt": 1797886574180
 }
