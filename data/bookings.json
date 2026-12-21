@@ -5945,10 +5945,10 @@
       "firstName": "Datsika",
       "lastName": "kor",
       "date": "2026-12-22",
-      "time": "12:00",
-      "timeEnd": "13:00",
+      "time": "13:00",
+      "timeEnd": "14:00",
       "description": "",
-      "updatedAt": 1796128119380
+      "updatedAt": 1797892741086
     },
     {
       "id": "3ff01300-b3f1-489e-be1a-afdbc53643a7",
@@ -6691,5 +6691,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797892709293
+  "updatedAt": 1797892741852
 }
