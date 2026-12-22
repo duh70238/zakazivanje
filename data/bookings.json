@@ -6561,16 +6561,6 @@
       "updatedAt": 1797692169289
     },
     {
-      "id": "e9f747c7-cfae-4147-ab02-96ecd5c4c4fd",
-      "firstName": "Nika",
-      "lastName": "gl",
-      "date": "2027-01-12",
-      "time": "17:00",
-      "timeEnd": "18:00",
-      "description": "",
-      "updatedAt": 1797951112039
-    },
-    {
       "id": "5da75aef-a0c0-468b-8706-bb26e318e07e",
       "firstName": "Setra od male pl",
       "lastName": "0637052398",
@@ -6711,5 +6701,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797951113236
+  "updatedAt": 1797951136767
 }
