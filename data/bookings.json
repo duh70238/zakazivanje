@@ -6151,6 +6151,16 @@
       "updatedAt": 1797892707662
     },
     {
+      "id": "e8367080-6948-40e7-ab03-c17feb5c52c7",
+      "firstName": "Izlivanje",
+      "lastName": "od Ene drugaruca",
+      "date": "2026-12-25",
+      "time": "17:30",
+      "timeEnd": "19:30",
+      "description": "",
+      "updatedAt": 1797969377790
+    },
+    {
       "id": "f68fa70a-36f4-4065-9a48-183595a9a6d7",
       "firstName": "Atistotelova",
       "lastName": "z",
@@ -6721,5 +6731,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797962341040
+  "updatedAt": 1797969378579
 }
