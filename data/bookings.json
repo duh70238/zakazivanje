@@ -6521,16 +6521,6 @@
       "updatedAt": 1797886572426
     },
     {
-      "id": "9f9f7acd-df2f-4d6d-8ee1-66e864243aa7",
-      "firstName": "Komsinica",
-      "lastName": "korekcija",
-      "date": "2027-01-11",
-      "time": "13:00",
-      "timeEnd": "14:00",
-      "description": "",
-      "updatedAt": 1796908517832
-    },
-    {
       "id": "ad79184a-2dee-4c42-bf91-eee92bd22f5a",
       "firstName": "Mala Maj",
       "lastName": "ruke",
@@ -6691,5 +6681,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1797892741852
+  "updatedAt": 1797936932582
 }
