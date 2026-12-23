@@ -6711,6 +6711,16 @@
       "updatedAt": 1798043453760
     },
     {
+      "id": "e4539c27-760d-4e35-91ed-c21c09702c89",
+      "firstName": "Cerka poreska",
+      "lastName": "ruke",
+      "date": "2027-01-18",
+      "time": "18:00",
+      "timeEnd": "19:00",
+      "description": "",
+      "updatedAt": 1798051697651
+    },
+    {
       "id": "d5b708b0-d63d-4e69-86aa-17bf8b4cfd9e",
       "firstName": "Datiska",
       "lastName": "nokti",
@@ -6741,5 +6751,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798043455397
+  "updatedAt": 1798051698423
 }
