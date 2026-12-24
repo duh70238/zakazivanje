@@ -6711,6 +6711,16 @@
       "updatedAt": 1798043453760
     },
     {
+      "id": "67cf9cd9-a58c-4ac2-8e73-453bf80f4892",
+      "firstName": "Dr Jelena",
+      "lastName": "crvena",
+      "date": "2027-01-18",
+      "time": "16:00",
+      "timeEnd": "17:00",
+      "description": "",
+      "updatedAt": 1798127417247
+    },
+    {
       "id": "e4539c27-760d-4e35-91ed-c21c09702c89",
       "firstName": "Cerka poreska",
       "lastName": "ruke",
@@ -6751,5 +6761,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798051698423
+  "updatedAt": 1798127417792
 }
