@@ -6771,6 +6771,16 @@
       "updatedAt": 1798139892393
     },
     {
+      "id": "61335516-44d0-48ed-9270-43dff7532d20",
+      "firstName": "Snajka",
+      "lastName": "cerka",
+      "date": "2027-01-22",
+      "time": "14:00",
+      "timeEnd": "15:00",
+      "description": "",
+      "updatedAt": 1798212899713
+    },
+    {
       "id": "2a0fa300-ce65-4c91-8d0f-e65ff33f6289",
       "firstName": "Jana",
       "lastName": "Spanija",
@@ -6801,5 +6811,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798208213275
+  "updatedAt": 1798212900839
 }
