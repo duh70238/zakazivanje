@@ -6611,6 +6611,16 @@
       "updatedAt": 1798030982647
     },
     {
+      "id": "2b3c0c13-3346-4c5e-aede-a679b1f5a580",
+      "firstName": "Lana Vrsnina",
+      "lastName": "ruke",
+      "date": "2027-01-13",
+      "time": "13:30",
+      "timeEnd": "14:30",
+      "description": "",
+      "updatedAt": 1798216483290
+    },
+    {
       "id": "c93917d5-51c9-4391-9e55-1aedce285583",
       "firstName": "Valentina Marina",
       "lastName": "sve",
@@ -6811,5 +6821,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798212900839
+  "updatedAt": 1798216484043
 }
