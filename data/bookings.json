@@ -6751,6 +6751,16 @@
       "updatedAt": 1798127417247
     },
     {
+      "id": "dc0963cd-34af-46b2-ac39-97d7b00aac84",
+      "firstName": "Aristotelova",
+      "lastName": "z",
+      "date": "2027-01-18",
+      "time": "17:00",
+      "timeEnd": "18:00",
+      "description": "",
+      "updatedAt": 1798283883104
+    },
+    {
       "id": "e4539c27-760d-4e35-91ed-c21c09702c89",
       "firstName": "Cerka poreska",
       "lastName": "ruke",
@@ -6831,5 +6841,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798223048085
+  "updatedAt": 1798283884887
 }
