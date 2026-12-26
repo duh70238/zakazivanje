@@ -6231,16 +6231,6 @@
       "updatedAt": 1795876651113
     },
     {
-      "id": "a3d86c03-26df-4924-a131-5bc3f4b16dcb",
-      "firstName": "Lacina kol",
-      "lastName": "korek",
-      "date": "2026-12-27",
-      "time": "13:00",
-      "timeEnd": "14:00",
-      "description": "",
-      "updatedAt": 1796160007904
-    },
-    {
       "id": "c3eafabf-8510-40c1-9170-db624235d86d",
       "firstName": "Sanja",
       "lastName": "Skola",
@@ -6249,6 +6239,16 @@
       "timeEnd": "15:00",
       "description": "",
       "updatedAt": 1795886223648
+    },
+    {
+      "id": "a3d86c03-26df-4924-a131-5bc3f4b16dcb",
+      "firstName": "Lacina kol",
+      "lastName": "korek",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "timeEnd": "16:00",
+      "description": "",
+      "updatedAt": 1798292985967
     },
     {
       "id": "e0e93e2b-3fe9-4fc5-ae09-d32e16838750",
@@ -6851,5 +6851,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798289828446
+  "updatedAt": 1798292986626
 }
