@@ -6201,16 +6201,6 @@
       "updatedAt": 1794838744409
     },
     {
-      "id": "e0f08555-300c-4d90-aefe-285a10939ce6",
-      "firstName": "Maja",
-      "lastName": "noge",
-      "date": "2026-12-26",
-      "time": "15:30",
-      "timeEnd": "16:00",
-      "description": "",
-      "updatedAt": 1797601672776
-    },
-    {
       "id": "e22bd4f1-ac8f-41f6-a1f6-01e10c133a69",
       "firstName": "Teodrina sestra",
       "lastName": "izliva",
@@ -6861,5 +6851,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798300766520
+  "updatedAt": 1798301068232
 }
