@@ -6251,16 +6251,6 @@
       "updatedAt": 1797358146058
     },
     {
-      "id": "37e04352-c8a5-41e9-94bd-50c1e618bf6f",
-      "firstName": "Mica masa",
-      "lastName": "ruke frenc i noge",
-      "date": "2026-12-27",
-      "time": "18:00",
-      "timeEnd": "20:00",
-      "description": "",
-      "updatedAt": 1797368906022
-    },
-    {
       "id": "5dca1417-ef3b-4660-85a0-6648696a942e",
       "firstName": "Miona gl",
       "lastName": "gl",
@@ -6851,5 +6841,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798301068232
+  "updatedAt": 1798364807820
 }
