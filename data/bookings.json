@@ -6381,16 +6381,6 @@
       "updatedAt": 1796932740734
     },
     {
-      "id": "d7335d87-c50d-4983-b169-6de6c860ec8e",
-      "firstName": "Ivana Bojanina",
-      "lastName": "ruke",
-      "date": "2026-12-29",
-      "time": "20:00",
-      "timeEnd": "21:00",
-      "description": "",
-      "updatedAt": 1797346272883
-    },
-    {
       "id": "978c1a69-ea59-4158-ac48-dcf6627ffa8c",
       "firstName": "Ivana Bojanina",
       "lastName": "rukeee",
@@ -6841,5 +6831,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798364807820
+  "updatedAt": 1798368195615
 }
