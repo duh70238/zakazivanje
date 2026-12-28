@@ -6791,6 +6791,16 @@
       "updatedAt": 1798478262819
     },
     {
+      "id": "faa17a96-0380-44d6-94f9-1462bbe60393",
+      "firstName": "Helena",
+      "lastName": "kor",
+      "date": "2027-01-18",
+      "time": "20:00",
+      "timeEnd": "21:00",
+      "description": "",
+      "updatedAt": 1798489648266
+    },
+    {
       "id": "d5b708b0-d63d-4e69-86aa-17bf8b4cfd9e",
       "firstName": "Datiska",
       "lastName": "nokti",
@@ -6941,5 +6951,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798478263682
+  "updatedAt": 1798489649298
 }
