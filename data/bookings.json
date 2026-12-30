@@ -6551,16 +6551,6 @@
       "updatedAt": 1797605340400
     },
     {
-      "id": "eb283865-ab34-4db6-8bac-f130c21527f4",
-      "firstName": "Tetka",
-      "lastName": "gl",
-      "date": "2027-01-11",
-      "time": "17:00",
-      "timeEnd": "18:00",
-      "description": "",
-      "updatedAt": 1797358308636
-    },
-    {
       "id": "aa005464-e165-48ae-a8b7-ea65c127dbd1",
       "firstName": "Dejana",
       "lastName": "ruke",
@@ -7051,5 +7041,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798639178993
+  "updatedAt": 1798657067675
 }
