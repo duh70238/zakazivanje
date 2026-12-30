@@ -6501,16 +6501,6 @@
       "updatedAt": 1797089959823
     },
     {
-      "id": "02518563-54a3-4f6d-976e-e31231f56197",
-      "firstName": "Mica Masa",
-      "lastName": "frenc ruke noge",
-      "date": "2027-01-03",
-      "time": "17:00",
-      "timeEnd": "20:00",
-      "description": "",
-      "updatedAt": 1798631262938
-    },
-    {
       "id": "b9b16284-ffc2-487f-ae15-08ccce108916",
       "firstName": "Masa",
       "lastName": "kor",
@@ -7071,5 +7061,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798657657386
+  "updatedAt": 1798659038381
 }
