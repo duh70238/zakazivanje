@@ -6431,6 +6431,16 @@
       "updatedAt": 1796910165950
     },
     {
+      "id": "44fda07b-09f3-4319-87cb-2cf3a22e72e7",
+      "firstName": "Nikol",
+      "lastName": "izliva",
+      "date": "2026-12-30",
+      "time": "15:00",
+      "timeEnd": "18:00",
+      "description": "",
+      "updatedAt": 1798657639811
+    },
+    {
       "id": "bc0618ef-5489-497e-a61f-0cb3b95c9cde",
       "firstName": "Miina",
       "lastName": "ruke",
@@ -7051,5 +7061,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798657115916
+  "updatedAt": 1798657641210
 }
