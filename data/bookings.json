@@ -6911,6 +6911,16 @@
       "updatedAt": 1798300764935
     },
     {
+      "id": "43c20d0c-78e8-4aa7-926e-d14fd65186f5",
+      "firstName": "Mala plava cerka",
+      "lastName": "ruke",
+      "date": "2027-01-22",
+      "time": "13:00",
+      "timeEnd": "15:00",
+      "description": "",
+      "updatedAt": 1798636072342
+    },
+    {
       "id": "61335516-44d0-48ed-9270-43dff7532d20",
       "firstName": "Snajka",
       "lastName": "cerka",
@@ -7031,5 +7041,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798631264594
+  "updatedAt": 1798636073690
 }
