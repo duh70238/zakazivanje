@@ -6501,6 +6501,16 @@
       "updatedAt": 1797089959823
     },
     {
+      "id": "fd42ced1-73d2-4cfa-bb69-19e8cbf7b25f",
+      "firstName": "Maja ruke noge",
+      "lastName": "kor",
+      "date": "2027-01-03",
+      "time": "17:00",
+      "timeEnd": "19:00",
+      "description": "",
+      "updatedAt": 1798740966204
+    },
+    {
       "id": "b9b16284-ffc2-487f-ae15-08ccce108916",
       "firstName": "Masa",
       "lastName": "kor",
@@ -7061,5 +7071,5 @@
       "updatedAt": 1796311104711
     }
   ],
-  "updatedAt": 1798671452840
+  "updatedAt": 1798740967104
 }
